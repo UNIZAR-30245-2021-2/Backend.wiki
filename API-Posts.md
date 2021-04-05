@@ -26,7 +26,7 @@
         "updated_at": "0001-01-01T00:00:00Z"
     }
 }
-
+```
 # 🔒 Returns posts by subject
 * URL: `{{HOST}}/api/v1/posts/subject/{subjectId}`
 * Method: `GET`
