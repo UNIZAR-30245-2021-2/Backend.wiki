@@ -65,7 +65,7 @@
     "message": "password don't match"
 }
 ```
-# 🔒 Response one user by username
+# 🔒 Response one user by id
 * URL: `{{HOST}}/api/v1/users/{id}`
 * Method: `GET`
 * URL Params Required: `id=[integer]`
