@@ -27,6 +27,25 @@
     }
 }
 ```
+# 🔒 Returns post by id
+* URL: `{{HOST}}/api/v1/posts/{id}`
+* Method: `GET`
+* URL Params Required: `id=[integer]`
+* Success Response: 
+```
+{
+    "post": {
+        "id": 1,
+        "title": "Primera publicación",
+        "category": "Anuncio",
+        "body": "Anuncio vinculado a la asignatura de Arquitectura del software.",
+        "user_id": 1,
+        "subject_id": 1,
+        "created_at": "2021-03-08T16:13:06.63227Z",
+        "updated_at": "2021-03-08T16:13:06.63227Z"
+    }
+}
+```
 # 🔒 Returns posts by subject
 * URL: `{{HOST}}/api/v1/posts/subject/{subjectId}`
 * Method: `GET`
