@@ -46,10 +46,10 @@
     }
 }
 ```
-# 🔒 Returns posts by subject
-* URL: `{{HOST}}/api/v1/posts/subject/{subjectId}`
+# 🔒 Returns ordered posts by subject
+* URL: `{{HOST}}/api/v1/posts/subject/{subjectId}/{order}`
 * Method: `GET`
-* URL Params Required: `id=[integer]`
+* URL Params Required: `subjectId=[integer]` `order=[created/updated]`
 * Success Response: 
 ```
 {
@@ -58,9 +58,13 @@
             "id": 1,
             "title": "Primera publicación",
             "category": "Anuncio",
-            "body": "Anuncio vinculado a la asignatura de Arquitectura del software.",
-            "user_id": 1,
-            "subject_id": 1,
+            "created_at": "2021-03-08T16:13:06.63227Z",
+            "updated_at": "2021-03-08T16:13:06.63227Z"
+        },
+        {
+            "id": 4,
+            "title": "Primera publicación COPIA",
+            "category": "Anuncio",
             "created_at": "2021-03-08T16:13:06.63227Z",
             "updated_at": "2021-03-08T16:13:06.63227Z"
         },
@@ -68,9 +72,6 @@
             "id": 2,
             "title": "Segunda publicación",
             "category": "Anuncio",
-            "body": "REPETIDO Anuncio vinculado a la asignatura de Arquitectura del software.",
-            "user_id": 1,
-            "subject_id": 1,
             "created_at": "2021-03-08T16:13:33.821175Z",
             "updated_at": "2021-03-08T16:13:33.821175Z"
         }
