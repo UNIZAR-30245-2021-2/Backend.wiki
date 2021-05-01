@@ -147,3 +147,7 @@
     "body": "Cuerpo de la publicación"
 }
 ```
+# 🔒 Remove a stored post by id
+* URL: `{{HOST}}/api/v1/posts/{id}`
+* Method: `DELETE`
+* URL Params Required: `id=[integer]`
