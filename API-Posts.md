@@ -85,6 +85,7 @@
             "id": 1,
             "title": "Primera publicación",
             "category": "Anuncio",
+            "user_id": 1,
             "created_at": "2021-03-08T16:13:06.63227Z",
             "updated_at": "2021-03-08T16:13:06.63227Z"
         },
@@ -92,15 +93,9 @@
             "id": 2,
             "title": "Segunda publicación",
             "category": "Anuncio",
+            "user_id": 1,
             "created_at": "2021-03-08T16:13:33.821175Z",
             "updated_at": "2021-03-08T16:13:33.821175Z"
-        },
-        {
-            "id": 4,
-            "title": "Primera publicación COPIA",
-            "category": "Anuncio",
-            "created_at": "2021-03-08T16:13:06.63227Z",
-            "updated_at": "2021-03-08T16:13:06.63227Z"
         }
     ]
 }
