@@ -112,13 +112,7 @@
             "id": 1,
             "title": "Primera publicación",
             "category": "Anuncio",
-            "created_at": "2021-03-08T16:13:06.63227Z",
-            "updated_at": "2021-03-08T16:13:06.63227Z"
-        },
-        {
-            "id": 4,
-            "title": "Primera publicación COPIA",
-            "category": "Anuncio",
+            "user_id": 1,
             "created_at": "2021-03-08T16:13:06.63227Z",
             "updated_at": "2021-03-08T16:13:06.63227Z"
         }
