@@ -48,3 +48,17 @@
     ]
 }
 ```
+# 🔒 Update a stored reply by id
+* URL: `{{HOST}}/api/v1/replies/{id}`
+* Method: `PUT`
+* URL Params Required: `id=[integer]`
+* JSON Body:
+```
+{
+    "body": "ACTUALIZADA Respuesta de javierherrer a Primera publicación en Arquitectura del software."
+}
+```
+# 🔒 Remove a stored reply by id
+* URL: `{{HOST}}/api/v1/replies/{id}`
+* Method: `DELETE`
+* URL Params Required: `id=[integer]`
