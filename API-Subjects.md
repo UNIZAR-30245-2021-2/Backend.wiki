@@ -45,3 +45,7 @@
     ]
 }
 ```
+# 🔒 Remove a stored subject by id
+* URL: `{{HOST}}/api/v1/subjects/{id}`
+* Method: `DELETE`
+* URL Params Required: `id=[integer]`
