@@ -24,7 +24,7 @@
 }
 ```
 # 🔒 Returns replies by post
-* URL: `{{HOST}}/api/v1/replies/{postId}`
+* URL: `{{HOST}}/api/v1/replies/post/{postId}`
 * Method: `GET`
 * URL Params Required: `postId=[integer]`
 * Success Response: 
